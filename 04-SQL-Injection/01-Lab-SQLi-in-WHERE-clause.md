@@ -35,4 +35,8 @@ SELECT * FROM products WHERE category = '' OR 1=1--' AND released = 1
 
 5. Sent the request and confirmed that all products—including the hidden, unreleased ones—were displayed on the page.
 
-Proof of Completion
+---
+
+### Proof of Completion
+
+![Lab Solved](./assets/lab-01-sqli-where.png)
