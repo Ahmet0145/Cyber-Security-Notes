@@ -34,5 +34,7 @@ SELECT * FROM users WHERE username = 'administrator'--' AND password = '...'
 
 5. Sent the request and confirmed that we logged in directly as administrator without needing the password.
 
+---
+
 ### Proof of Completion
 ![Lab Solved](../assets/lab-02-sqli-login-bypass.png)
