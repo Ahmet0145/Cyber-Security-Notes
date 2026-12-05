@@ -18,13 +18,21 @@ Because the username input is placed directly into the query without parameteriz
 
 ### Proof of Concept (PoC) & Exploitation Steps
 
-1-Opened the login page and intercepted the login request using Burp Suite.
+1. Opened the login page and intercepted the login request using Burp Suite.
 
-2-Changed the username parameter value to:
+2. Changed the username parameter value to:
 ```
 administrator'--
 ```
 
-3-Left the password field with any dummy value (it gets commented out anyway).
+3. Left the password field with any dummy value (it gets commented out anyway).
 
-4The resulting backend SQL query works like this:
+4. The resulting backend SQL query works like this:
+```
+SELECT * FROM users WHERE username = 'administrator'--' AND password = '...'
+```
+
+5. Sent the request and confirmed that we logged in directly as administrator without needing the password.
+
+### Proof of Completion
+![Lab Solved](./assets/lab-02-sqli-login-bypass.png)
