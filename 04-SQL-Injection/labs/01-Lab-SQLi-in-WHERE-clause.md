@@ -39,4 +39,4 @@ SELECT * FROM products WHERE category = '' OR 1=1--' AND released = 1
 
 ### Proof of Completion
 
-![Lab Solved](./assets/lab-01-sqli-where.png)
+![Lab Solved](../assets/lab-01-sqli-where.png)
