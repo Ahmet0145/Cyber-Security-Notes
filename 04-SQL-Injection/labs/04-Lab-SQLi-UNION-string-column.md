@@ -28,6 +28,8 @@ By placing the lab's string value inside `NULL` slots one by one, we can see whi
 
 3. Sent the request and confirmed that 6e5m7g appeared on the page without any error, meaning the 2nd column supports string data.
 
+---
+
 ### Proof of Completion
 
 ![Lab Solved](../assets/lab-04-sqli-union-string.png)
