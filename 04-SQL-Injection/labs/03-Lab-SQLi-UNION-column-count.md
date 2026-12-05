@@ -30,5 +30,7 @@ By starting with one `NULL` and adding more (`NULL,NULL`, `NULL,NULL,NULL`) with
 
 5. Confirmed that the error disappeared and the page returned a valid response, showing that the query returns 3 columns.
 
+---
+
 ### Proof of Completion
 ![Lab Solved](../assets/lab-03-sqli-union-columns.png)
